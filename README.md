@@ -49,7 +49,7 @@ I’m also interested in startups, entrepreneurship, automation, and turning use
 **Learning now**  
 ![Python — Learning](https://img.shields.io/badge/Python-Learning-3776AB?logo=python&logoColor=white)
 ![SQL — Learning](https://img.shields.io/badge/SQL-Learning-4479A1?logo=postgresql&logoColor=white)
-![DSA — Learning](https://img.shields.io/badge/DSA-Learning-6A5ACD)
+![C++ & DSA — Learning](https://img.shields.io/badge/C%2B%2B%20%26%20DSA-Learning-00599C?logo=cplusplus&logoColor=white)
 
 **Exploring next**  
 ![Data Science — Exploring](https://img.shields.io/badge/Data_Science-Exploring-2E8B57)
