@@ -5,6 +5,13 @@
 
 I’m building my engineering skills step by step: starting with Python and problem solving, then growing into data science, machine learning, and practical AI applications. I learn by building, testing ideas, debugging, and documenting what I discover.
 
+## Certificates & Achievements
+
+I’m building practical foundations in Python and data science through structured coursework. These certificates document two milestones in that learning journey:
+
+- [The Ultimate Job Ready Data Science Course](certificates/the-ultimate-job-ready-data-science-course.pdf)
+- [Complete 2026 Python Bootcamp: Learn Python from Scratch](certificates/complete-2026-python-bootcamp-learn-python-from-scratch.pdf)
+
 ## What I'm learning
 
 - **Programming:** Python, Data Structures & Algorithms, SQL
